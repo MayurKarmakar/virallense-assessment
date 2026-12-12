@@ -1,0 +1,1524 @@
+{
+  "label": "baseline",
+  "at": "2026-12-10T18:36:19.272Z",
+  "commit": "cbaafe2",
+  "config": {
+    "embeddingModel": "Xenova/bge-small-en-v1.5",
+    "rerankModel": "mixedbread-ai/mxbai-rerank-xsmall-v1",
+    "minScore": 0.1,
+    "chunking": {
+      "targetChars": 1100,
+      "maxChars": 1500,
+      "minChars": 300,
+      "overlapChars": 200
+    }
+  },
+  "ingest": [
+    {
+      "file": "irs-p15-2025.pdf",
+      "versionId": "b338e334-b059-441f-a197-fd7f690e69f6",
+      "ms": 17271,
+      "status": "ready",
+      "error": null,
+      "pages": 58,
+      "chunks": 400,
+      "tableChunks": 150,
+      "withHeading": 398,
+      "len": {
+        "min": 100,
+        "median": 666,
+        "max": 1679,
+        "overMax": 27
+      },
+      "repeatedLineShare": 0.011191047162270184,
+      "topRepeated": [
+        "7x | Special Classes of Employment and | Treatment Under Employment Taxes",
+        "7x | Special Types of Payments | Federal Income Tax Social Security and W"
+      ],
+      "integrity": null
+    },
+    {
+      "file": "irs-p15-2026.pdf",
+      "versionId": "88280cd8-a279-4e77-bc36-1d94c7f6a935",
+      "ms": 16782,
+      "status": "ready",
+      "error": null,
+      "pages": 59,
+      "chunks": 399,
+      "tableChunks": 151,
+      "withHeading": 399,
+      "len": {
+        "min": 97,
+        "median": 738,
+        "max": 1712,
+        "overMax": 36
+      },
+      "repeatedLineShare": 0.01092896174863388,
+      "topRepeated": [
+        "7x | Special classes of employment and |  | Treatment under employment ta",
+        "7x | special types of payments | Federal income tax withholding | Social "
+      ],
+      "integrity": {
+        "sampled": 40,
+        "inText": 2,
+        "inChunk": 2,
+        "broken": [
+          "This account has an annual contribution limit of $5,000 (other than exempt contributions), which will be indexed for inflation after tax year 2027.",
+          "Certification as a CPEO may affect the employment tax liabilities of both the CPEO and its customers.",
+          "Qualified differential wage payments made by employers to individuals serving in the U.S.",
+          "Whether you rely on a tax professional or handle your own taxes, the IRS offers you convenient and secure programs to make filing and payment easier.",
+          "Record each new employee’s name and SSN from their social security card if it is available.",
+          "Write to the IRS office where you file your returns, using the Without a payment address provided in the instructions for your employment tax return, to notify the IRS of any business name change.",
+          "However, a statewide legal holiday doesn’t delay the due date of federal tax deposits.",
+          "Employees that made a mid-year change may be underwithheld or overwithheld once their Form W-4 is applied to the next full calendar year.",
+          "If you have any questions about coverage under a section 218 (Social Security Act) agreement, contact the appropriate state official.",
+          "Although the following persons may not be common-law employees, they’re considered employees by statute for social security and Medicare tax purposes if the conditions under Tests, later, are met.",
+          "Section 3509 rates aren’t available if you intentionally disregard the requirement to withhold taxes from the employee or if you withheld income taxes but not social security or Medicare tax.",
+          "It isn’t necessary to correct other years if the previous name and number were used for years before the most recent Form W-2.",
+          "However, you and your employee can agree to have federal income tax withheld on noncash wages.",
+          "Other than the amount of these expenses, your employees’ business expenses must be substantiated (for example, the business purpose of the travel or the number of business miles driven).",
+          "You must generally include fringe benefits in an employee’s wages (but see Nontaxable fringe benefits next).",
+          "In general, sick pay is any amount you pay under a plan to an employee who is unable to work because of sickness or injury.",
+          "For additional information on reporting tips, see section 13 and the General Instructions for Forms W-2 and W-3.",
+          "If you didn’t withhold income tax from the employee’s regular wages in the current or immediately preceding calendar year, use method 1b.",
+          "If applicable, in Step 2, employees increase their withholding to account for higher tax rates due to income from other jobs in their household.",
+          "Don’t accept any withholding or estimated tax payments from your employees in addition to withholding based on their Form W-4.",
+          "The IRS uses information reported on Form W-2 to identify employees with withholding compliance problems.",
+          "The Federal Insurance Contributions Act (FICA) provides for a federal system of old-age, survivors, disability, and hospital insurance.",
+          "If you don’t withhold the taxes, however, you must still pay them on behalf of the employee.",
+          "If a substitute for Form W-2 is given to the employee on time but doesn’t have the required statement, you must notify the employee within 1 week of the date the substitute for Form W-2 is given.",
+          "Deposit taxes for payments made on Saturday, Sunday, Monday, and/or Tuesday by the following Friday.",
+          "However, once you accumulate at least $100,000 in a deposit period, stop accumulating at the end of that day and begin to accumulate anew on the next day.",
+          "The penalties don’t apply if any failure to make a proper and timely deposit was due to reasonable cause and not to willful neglect.",
+          "If you withhold or are required to withhold federal income tax (including backup withholding) from nonpayroll payments, you must file Form 945.",
+          "Employers with multiple locations or divisions must file only one Form 941 per quarter or one Form 944 per year.",
+          "The former employees must pay the employee share of the social security and Medicare taxes ($200) on the policies.",
+          "For more information, go to the SSA’s Employer W-2 Filing Instructions & Information webpage at SSA.gov/employer.",
+          "In some states, the wages subject to state unemployment tax are the same as the wages subject to FUTA tax.",
+          "See section 5 and section 13. 2 Benefits provided under cafeteria plans may qualify for exclusion from wages for social security, Medicare, and FUTA taxes.",
+          "Exempt if performed by an individual under age 18 during any portion of the calendar year and isn’t the principal occupation of the employee.",
+          "Service not in the course of the employer’s trade or business (other than on a farm operated for profit or for household employment in private homes).",
+          "The following are common third-party payers who an employer may contract with to perform payroll and related tax duties.",
+          "Certification as a CPEO may affect the employment tax liabilities of both the CPEO and its customers.",
+          "This section describes what “federal income taxes” are subject to these certification procedures."
+        ]
+      }
+    },
+    {
+      "file": "bert-naacl-2019.pdf",
+      "versionId": "a0e70003-c9af-46a2-8a34-5847757b5160",
+      "ms": 4345,
+      "status": "ready",
+      "error": null,
+      "pages": 16,
+      "chunks": 106,
+      "tableChunks": 66,
+      "withHeading": 106,
+      "len": {
+        "min": 152,
+        "median": 551,
+        "max": 1572,
+        "overMax": 2
+      },
+      "repeatedLineShare": 0.008714596949891068,
+      "topRepeated": [
+        "4x | trary span of contiguous text, rather than an actual | case, the fin"
+      ],
+      "integrity": {
+        "sampled": 40,
+        "inText": 3,
+        "inChunk": 3,
+        "broken": [
+          "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers.",
+          "We argue that current techniques restrict the power of the pre-trained representations, especially for the ﬁne-tuning approaches.",
+          "BERT alleviates the previously mentioned unidirectionality constraint by using a “masked language model” (MLM) pre-training objective, inspired by the Cloze task (Taylor, 1953).",
+          "This is also in contrast to Peters et al. (2018a), which uses a shallow concatenation of independently trained left-to-right and right-to-left LMs.",
+          "ELMo and its predecessor (Peters et al., 2017, 2018a) generalize traditional word embedding research along a different dimension.",
+          "Fedus et al. (2018) shows that the cloze task can be used to improve the robustness of text generation models.",
+          "For ﬁnetuning, the BERT model is ﬁrst initialized with the pre-trained parameters, and all of the parameters are ﬁne-tuned using labeled data from the downstream tasks.",
+          "BERTBASE was chosen to have the same model size as OpenAI GPT for comparison purposes.",
+          "The ﬁnal hidden state corresponding to this token is used as the aggregate sequence representation for classiﬁcation tasks.",
+          "In order to train a deep bidirectional representation, we simply mask some percentage of the input tokens at random, and then predict those masked tokens.",
+          "Although this allows us to obtain a bidirectional pre-trained model, a downside is that we are creating a mismatch between pre-training and ﬁne-tuning, since the [MASK] token does not appear during ﬁne-tuning.",
+          "It is critical to use a document-level corpus rather than a shufﬂed sentence-level corpus such as the Billion Word Benchmark (Chelba et al., 2013) in order to extract long contiguous sequences.",
+          "The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks.",
+          "Additionally, for BERTLARGE we found that ﬁnetuning was sometimes unstable on small datasets, so we ran several random restarts and selected the best model on the Dev set.",
+          "We ﬁnd that BERTLARGE signiﬁcantly outperforms BERTBASE across all tasks, especially those with very little training data.",
+          "The score of a candidate span from position i to position j is deﬁned as S·Ti + E·Tj, and the maximum scoring span where j ≥i is used as a prediction.",
+          "The BERT ensemble is 7x systems which use different pre-training checkpoints and ﬁne-tuning seeds.",
+          "Table 4: SWAG Dev and Test accuracies. †Human performance is measured with 100 samples, as reported in the SWAG paper.",
+          "The only task-speciﬁc parameters introduced is a vector whose dot product with the [CLS] token representation C denotes a score for each choice which is normalized with a softmax layer.",
+          "The left-only constraint was also applied at ﬁne-tuning, because removing it introduced a pre-train/ﬁne-tune mismatch that degraded downstream performance.",
+          "For SQuAD it is intuitively clear that a LTR model will perform poorly at token predictions, since the token-level hidden states have no rightside context.",
+          "We trained a number of BERT models with a differing number of layers, hidden units, and attention heads, while otherwise using the same hyperparameters and training procedure as described previously.",
+          "By contrast, BERTBASE contains 110M parameters and BERTLARGE contains 340M parameters.",
+          "Second, there are major computational beneﬁts to pre-compute an expensive representation of the training data once and then run many experiments with cheaper models on top of this representation.",
+          "To ablate the ﬁne-tuning approach, we apply the feature-based approach by extracting the activations from one or more layers without ﬁne-tuning any parameters of BERT.",
+          "Recent empirical improvements due to transfer learning with language models have demonstrated that rich, unsupervised pre-training is an integral part of many language understanding systems.",
+          "Character-level language modeling with deeper self-attention. arXiv preprint arXiv:1808.04444.",
+          "Supervised learning of universal sentence representations from natural language inference data.",
+          "Discourse-based objectives for fast unsupervised sentence representation learning.",
+          "Introduction to the conll-2003 shared task: Language-independent named entity recognition.",
+          "The purpose of this is to bias the representation towards the actual observed word.",
+          "In Section C.1 we demonstrate that MLM does converge marginally slower than a leftto-right model (which predicts every token), but the empirical improvements of the MLM model far outweigh the increased training cost.",
+          "We use a gelu activation (Hendrycks and Gimpel, 2016) rather than the standard relu, following OpenAI GPT.",
+          "We also observed that large data sets (e.g., 100k+ labeled training examples) were far less sensitive to hyperparameter choice than small data sets.",
+          "The most comparable existing pre-training method to BERT is OpenAI GPT, which trains a left-to-right Transformer LM on a large text corpus.",
+          "Given a pair of sentences, the goal is to predict whether the second sentence is an entailment, contradiction, or neutral with respect to the ﬁrst one.",
+          "CoLA The Corpus of Linguistic Acceptability is a binary single-sentence classiﬁcation task, where the goal is to predict whether an English sentence is linguistically “acceptable” or not (Warstadt et al., 2018)."
+        ]
+      }
+    },
+    {
+      "file": "uk-short-form-contract-v1.5A.docx",
+      "versionId": "8857b401-a4ac-4d1b-9b57-7112c7db2ea5",
+      "ms": 15182,
+      "status": "ready",
+      "error": null,
+      "pages": null,
+      "chunks": 429,
+      "tableChunks": 49,
+      "withHeading": 0,
+      "len": {
+        "min": 256,
+        "median": 1022,
+        "max": 2388,
+        "overMax": 27
+      },
+      "repeatedLineShare": 0.05224787363304982,
+      "topRepeated": [
+        "19x | \"Affiliates\" | in relation to a body corporate, any other entity whi",
+        "12x | Contract Reference | [Insert Buyer's contract reference number, if a",
+        "11x | \"Anti-virus Software\" | software that: protects the Supplier System "
+      ],
+      "integrity": {
+        "sampled": 40,
+        "inText": 40,
+        "inChunk": 40,
+        "broken": []
+      }
+    },
+    {
+      "file": "rfc6585.txt",
+      "versionId": "09344c95-28c6-45d6-a7de-eb7fd1661a1b",
+      "ms": 1016,
+      "status": "ready",
+      "error": null,
+      "pages": null,
+      "chunks": 17,
+      "tableChunks": 0,
+      "withHeading": 0,
+      "len": {
+        "min": 589,
+        "median": 1001,
+        "max": 1095,
+        "overMax": 0
+      },
+      "repeatedLineShare": 0.06716417910447761,
+      "topRepeated": [
+        "9x RFC 6585 Additional HTTP Status Codes April 2012"
+      ],
+      "integrity": {
+        "sampled": 40,
+        "inText": 40,
+        "inChunk": 40,
+        "broken": []
+      }
+    },
+    {
+      "file": "k8s-deployment.md",
+      "versionId": "8bc37b5f-4337-49ea-bf2f-ab64b0d7c1e0",
+      "ms": 3582,
+      "status": "ready",
+      "error": null,
+      "pages": null,
+      "chunks": 73,
+      "tableChunks": 0,
+      "withHeading": 71,
+      "len": {
+        "min": 317,
+        "median": 846,
+        "max": 1532,
+        "overMax": 3
+      },
+      "repeatedLineShare": 0.13333333333333333,
+      "topRepeated": [
+        "26x The output is similar to this:",
+        "7x kubectl get rs",
+        "5x deployment.apps/nginx-deployment image updated"
+      ],
+      "integrity": {
+        "sampled": 40,
+        "inText": 40,
+        "inChunk": 40,
+        "broken": []
+      }
+    }
+  ],
+  "versioning": {
+    "v1ChunksLeft": 0,
+    "activeIsV2": true,
+    "v1Status": "ready"
+  },
+  "summary": {
+    "answerable": {
+      "n": 46,
+      "vectorRecall30": 0.9782608695652174,
+      "keywordRecall30": 0.9347826086956522,
+      "fusedRecall20": 0.9347826086956522,
+      "hit1": 0.7391304347826086,
+      "hit3": 0.8478260869565217,
+      "hit6": 0.9347826086956522,
+      "mrr6": 0.8003623188405796,
+      "docHit1": 1
+    },
+    "byDoc": {
+      "IRS Publication 15": {
+        "n": 18,
+        "vectorRecall30": 1,
+        "keywordRecall30": 1,
+        "fusedRecall20": 1,
+        "hit1": 0.7222222222222222,
+        "hit3": 0.8333333333333334,
+        "hit6": 1,
+        "mrr6": 0.8046296296296296,
+        "docHit1": 1
+      },
+      "bert-naacl-2019": {
+        "n": 10,
+        "vectorRecall30": 0.9,
+        "keywordRecall30": 0.8,
+        "fusedRecall20": 0.7,
+        "hit1": 0.4,
+        "hit3": 0.6,
+        "hit6": 0.7,
+        "mrr6": 0.5,
+        "docHit1": 1
+      },
+      "uk-short-form-contract-v1.5A": {
+        "n": 7,
+        "vectorRecall30": 1,
+        "keywordRecall30": 1,
+        "fusedRecall20": 1,
+        "hit1": 0.8571428571428571,
+        "hit3": 1,
+        "hit6": 1,
+        "mrr6": 0.9047619047619048,
+        "docHit1": 1
+      },
+      "rfc6585": {
+        "n": 5,
+        "vectorRecall30": 1,
+        "keywordRecall30": 1,
+        "fusedRecall20": 1,
+        "hit1": 1,
+        "hit3": 1,
+        "hit6": 1,
+        "mrr6": 1,
+        "docHit1": 1
+      },
+      "k8s-deployment": {
+        "n": 6,
+        "vectorRecall30": 1,
+        "keywordRecall30": 0.8333333333333334,
+        "fusedRecall20": 1,
+        "hit1": 1,
+        "hit3": 1,
+        "hit6": 1,
+        "mrr6": 1,
+        "docHit1": 1
+      }
+    },
+    "pageCorrect": {
+      "ok": 22,
+      "of": 25
+    },
+    "gate": [
+      {
+        "tau": 0.01,
+        "passed": 46,
+        "blocked": 0
+      },
+      {
+        "tau": 0.05,
+        "passed": 46,
+        "blocked": 2
+      },
+      {
+        "tau": 0.1,
+        "passed": 46,
+        "blocked": 5
+      },
+      {
+        "tau": 0.2,
+        "passed": 46,
+        "blocked": 6
+      },
+      {
+        "tau": 0.3,
+        "passed": 46,
+        "blocked": 6
+      },
+      {
+        "tau": 0.5,
+        "passed": 40,
+        "blocked": 6
+      }
+    ],
+    "separation": 0.9565217391304348,
+    "latencyMs": {
+      "median": 1654.7009169999947,
+      "p95": 2339.471417000008
+    }
+  },
+  "questions": [
+    {
+      "id": "irs-wage-base",
+      "q": "What is the social security wage base limit for 2026?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "version",
+        "columns"
+      ],
+      "ms": 2491.475083999998,
+      "best": 0.971213606919976,
+      "sim": 0.7595485237221006,
+      "rank": {
+        "vector": 1,
+        "keyword": 2,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p29 The and Medicare taxes from your employees’ wages and pay wage base limit is the maximum wage subject to the t"
+    },
+    {
+      "id": "irs-wage-base-noyear",
+      "q": "Up to what amount of wages is social security tax withheld?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "version",
+        "columns",
+        "paraphrase"
+      ],
+      "ms": 1657.3316669999986,
+      "best": 0.8937047100900615,
+      "sim": 0.8127774261434374,
+      "rank": {
+        "vector": 1,
+        "keyword": 2,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p29 The and Medicare taxes from your employees’ wages and pay wage base limit is the maximum wage subject to the t"
+    },
+    {
+      "id": "irs-wage-base-2025",
+      "q": "What was the social security wage base in 2025?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "table",
+        "version"
+      ],
+      "ms": 1936.7254580000008,
+      "best": 0.4991014015756647,
+      "sim": 0.7192419171333364,
+      "rank": {
+        "vector": 2,
+        "keyword": 8,
+        "fused": 2,
+        "final": 2
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p2 the employer and employee. The social security wage Withholding Certificate, if one is submitted by the embase"
+    },
+    {
+      "id": "irs-medicare-rate",
+      "q": "What is the Medicare tax rate for employees and employers?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1511.3830420000086,
+      "best": 0.9624009678112351,
+      "sim": 0.7658216204441908,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p29 The and Medicare taxes from your employees’ wages and pay wage base limit is the maximum wage subject to the t"
+    },
+    {
+      "id": "irs-addl-medicare",
+      "q": "At what wage level does Additional Medicare Tax withholding begin?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 2051.384666999991,
+      "best": 0.76708822655802,
+      "sim": 0.8296725692662,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p29 In addition to withholding Medicare tax at 1.45%, you must withhold a Publication 15 (2026) 29 0.9% Additional"
+    },
+    {
+      "id": "irs-supp-rate",
+      "q": "What is the flat withholding rate on supplemental wages?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1545.9304580000025,
+      "best": 0.8531082694318776,
+      "sim": 0.8403546274236813,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p24 a. Withhold a flat 22% (no other percentage al- 2. Determine the amount of withholding on the comlowed). bined"
+    },
+    {
+      "id": "irs-supp-million",
+      "q": "What withholding rate applies to supplemental wages over $1 million?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1921.0053329999937,
+      "best": 0.845917516218949,
+      "sim": 0.7942857391493688,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p23 See to FUTA tax. Regulations section 31.3402(g)-1 for additional guidance. Publication 15 (2026) 23 Also see R"
+    },
+    {
+      "id": "irs-backup",
+      "q": "What is the backup withholding rate?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1502.7274170000019,
+      "best": 0.9372931680862927,
+      "sim": 0.8293146927306755,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p2 come tax on their income tax returns. Qualified overtime is Backup withholding. The backup withholding rate re"
+    },
+    {
+      "id": "irs-late-penalty",
+      "q": "What is the penalty for a tax deposit made 10 days late?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "table",
+        "reasoning"
+      ],
+      "ms": 1674.2643749999988,
+      "best": 0.8478827830682979,
+      "sim": 0.7830014074150105,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p35 ment. a. The first Wednesday or Friday (whichever comes first) that falls on or after the 15th day of the mont"
+    },
+    {
+      "id": "irs-depositor-type",
+      "q": "How do I know if I am a monthly or semiweekly schedule depositor?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1693.1939170000114,
+      "best": 0.8599252061114925,
+      "sim": 0.8150039646022513,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": false,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p33 | on Wednesday, Thursday, and/or Friday by the following | 943, line 13; Form 944, line 9; or Form 945, line 3"
+    },
+    {
+      "id": "irs-semiweekly-friday",
+      "q": "Under the semiweekly schedule, when are taxes on Friday payroll due?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns",
+        "reasoning"
+      ],
+      "ms": 1679.6687910000037,
+      "best": 0.38909837949154985,
+      "sim": 0.7935869703312689,
+      "rank": {
+        "vector": 6,
+        "keyword": 2,
+        "fused": 2,
+        "final": 4
+      },
+      "docRank": 1,
+      "pageOk": false,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p33 | on Wednesday, Thursday, and/or Friday by the following | 943, line 13; Form 944, line 9; or Form 945, line 3"
+    },
+    {
+      "id": "irs-next-day",
+      "q": "What is the $100,000 next-day deposit rule?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1692.7234999999928,
+      "best": 0.9036218979678469,
+      "sim": 0.7518343405575624,
+      "rank": {
+        "vector": 1,
+        "keyword": 15,
+        "fused": 5,
+        "final": 5
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p34 | schedule depositor accumulated taxes for payments | Wednesday through Friday must be deposited by the fol- |"
+    },
+    {
+      "id": "irs-futa",
+      "q": "What is the FUTA tax rate and on how much of each employee's wages?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1720.0712500000081,
+      "best": 0.6468168669162302,
+      "sim": 0.7733115387118777,
+      "rank": {
+        "vector": 4,
+        "keyword": 18,
+        "fused": 4,
+        "final": 3
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p44 ees in any calendar quarter in 2025 or 2026. A household employee is an employee who performs house- Depositin"
+    },
+    {
+      "id": "irs-futa-credit",
+      "q": "How large can the credit against FUTA tax be?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1654.7009169999947,
+      "best": 0.5998038365485191,
+      "sim": 0.7857557705668309,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p44 The debit card or using EFW, go to IRS.gov/Pay. credit may be as much as 5.4% of FUTA taxable wages. If you’re"
+    },
+    {
+      "id": "irs-election",
+      "q": "Are election workers subject to social security and Medicare taxes?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1642.5759160000016,
+      "best": 0.8336098187233425,
+      "sim": 0.7556034021850399,
+      "rank": {
+        "vector": 1,
+        "keyword": 6,
+        "fused": 2,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p2 the employer and employee. The social security wage Withholding Certificate, if one is submitted by the embase"
+    },
+    {
+      "id": "irs-w2-threshold",
+      "q": "What is the new Form W-2 reporting threshold when no tax was withheld?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1730.6360830000049,
+      "best": 0.6482381197524885,
+      "sim": 0.7959629759656105,
+      "rank": {
+        "vector": 4,
+        "keyword": 23,
+        "fused": 6,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p2 For payments made after calendar year 2025, dures in Pub. 15-T to allow the employee to account for P.L. 119-2"
+    },
+    {
+      "id": "irs-lookback-944",
+      "q": "What is the 2026 lookback period for a Form 944 filer?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "columns",
+        "table"
+      ],
+      "ms": 1710.9309590000048,
+      "best": 0.9388303416863062,
+      "sim": 0.8103219029212241,
+      "rank": {
+        "vector": 1,
+        "keyword": 2,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p32 Form 943 taxes and Form 941/944 taxes aren’t year). The lookback period for 2026 for a Form 943 or combined fo"
+    },
+    {
+      "id": "irs-tips",
+      "q": "Are tips subject to social security tax, and from what monthly amount?",
+      "doc": "IRS Publication 15",
+      "tags": [
+        "table",
+        "columns"
+      ],
+      "ms": 1727.6734170000127,
+      "best": 0.564107046592511,
+      "sim": 0.7887956844325587,
+      "rank": {
+        "vector": 9,
+        "keyword": 6,
+        "fused": 6,
+        "final": 5
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p22 ### from the employee the social security, Medicare, or in- 6. Tips come tax you deposited on their behalf and"
+    },
+    {
+      "id": "bert-large-params",
+      "q": "How many parameters does BERT large have?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1539.9321670000063,
+      "best": 0.7535156103969328,
+      "sim": 0.7746436327271519,
+      "rank": {
+        "vector": 5,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p3 | We introduce BERT and its detailed implementa- | We primarily report results on two model sizes: | | --- | -"
+    },
+    {
+      "id": "bert-base-shape",
+      "q": "How many layers and attention heads does BERT base have?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1567.3445829999982,
+      "best": 0.3079476924913891,
+      "sim": 0.7617764841980955,
+      "rank": {
+        "vector": 7,
+        "keyword": 1,
+        "fused": 1,
+        "final": 3
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p8 5.2 Effect of Model Size ablation studies can be found in Appendix C. In this section, we explore the effect o"
+    },
+    {
+      "id": "bert-mask-rate",
+      "q": "What percentage of tokens are masked during pre-training?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1570.8272080000024,
+      "best": 0.7899698598515184,
+      "sim": 0.7362299875938959,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": false,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p16 2. Question: Does MLM pre-training converge slower than LTR pre-training, since only 15% | of words are predic"
+    },
+    {
+      "id": "bert-corpus",
+      "q": "What data was BERT pre-trained on?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1568.8454159999965,
+      "best": 0.9543581128257329,
+      "sim": 0.7998633027239734,
+      "rank": {
+        "vector": 1,
+        "keyword": 4,
+        "fused": 2,
+        "final": 6
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p3 | We introduce BERT and its detailed implementa- | We primarily report results on two model sizes: | | --- | -"
+    },
+    {
+      "id": "bert-glue",
+      "q": "What GLUE score did BERT achieve?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1539.3610829999961,
+      "best": 0.7714682427778603,
+      "sim": 0.7492819577884159,
+      "rank": {
+        "vector": 4,
+        "keyword": 4,
+        "fused": 3,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p6 j BERTBASE and BERTLARGE outperform all sys- The analogous formula is used for the end of the tems on all task"
+    },
+    {
+      "id": "bert-mnli-table",
+      "q": "What is BERT large's MNLI accuracy in the GLUE test results table?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "table"
+      ],
+      "ms": 1710.265625,
+      "best": 0.49620615684361274,
+      "sim": 0.7735237456389616,
+      "rank": {
+        "vector": 8,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p6 j BERTBASE and BERTLARGE outperform all sys- The analogous formula is used for the end of the tems on all task"
+    },
+    {
+      "id": "bert-squad2",
+      "q": "What SQuAD 2.0 test F1 did BERT reach?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns",
+        "table"
+      ],
+      "ms": 1552.8486249999987,
+      "best": 0.3684590927950866,
+      "sim": 0.6519070527941654,
+      "rank": {
+        "vector": 9,
+        "keyword": 3,
+        "fused": 3,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p1 tasks, including pushing the GLUE score to jor limitation is that standard language models are 80.5% (7.7% poi"
+    },
+    {
+      "id": "bert-steps",
+      "q": "For how many steps and with what batch size was BERT pre-trained?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1587.4100000000035,
+      "best": 0.7956308091403188,
+      "sim": 0.7985679155602935,
+      "rank": {
+        "vector": 1,
+        "keyword": null,
+        "fused": 17,
+        "final": 2
+      },
+      "docRank": 1,
+      "pageOk": true,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p3 | We introduce BERT and its detailed implementa- | We primarily report results on two model sizes: | | --- | -"
+    },
+    {
+      "id": "bert-lr",
+      "q": "Which fine-tuning learning rates were tried for GLUE?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "columns"
+      ],
+      "ms": 1560.953708000001,
+      "best": 0.6186150718932262,
+      "sim": 0.7205195856404377,
+      "rank": {
+        "vector": 28,
+        "keyword": 18,
+        "fused": null,
+        "final": null
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p6 Table 1: GLUE Test results, scored by the evaluation server (https://gluebenchmark.com/leaderboard). The numbe"
+    },
+    {
+      "id": "bert-nsp",
+      "q": "How accurate is the final model on next sentence prediction?",
+      "doc": "bert-naacl-2019",
+      "tags": [
+        "footnote"
+      ],
+      "ms": 1577.7281660000008,
+      "best": 0.43813794723044014,
+      "sim": 0.7442595584469905,
+      "rank": {
+        "vector": null,
+        "keyword": 22,
+        "fused": null,
+        "final": null
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p8 5.2 Effect of Model Size ablation studies can be found in Appendix C. In this section, we explore the effect o"
+    },
+    {
+      "id": "uk-payment",
+      "q": "How quickly must the buyer pay a valid invoice?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "clause"
+      ],
+      "ms": 1226.8121660000033,
+      "best": 0.9108898489761714,
+      "sim": 0.8254068919617722,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- | Contract Reference | [Insert Buyer's contract reference number, if any] | | --- | --- | | Payment | Payment "
+    },
+    {
+      "id": "uk-liability",
+      "q": "What is the cap on each party's total liability?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "clause"
+      ],
+      "ms": 1494.0852920000034,
+      "best": 0.6833834656289576,
+      "sim": 0.7408494530451589,
+      "rank": {
+        "vector": 1,
+        "keyword": 2,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- liabilities and the liabilities of the other Suppliers. 2. Each Party's total aggregate liability under or in "
+    },
+    {
+      "id": "uk-termination",
+      "q": "How much notice must the buyer give to end the contract without a reason?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "clause",
+        "paraphrase"
+      ],
+      "ms": 1394.5881249999948,
+      "best": 0.9705449678965641,
+      "sim": 0.8020863054939454,
+      "rank": {
+        "vector": 4,
+        "keyword": 26,
+        "fused": 7,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- 3. The Buyer can extend the Contract where set out in the Order Form in accordance with the terms in the Order"
+    },
+    {
+      "id": "uk-records",
+      "q": "How long must the supplier keep records about the contract?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "clause"
+      ],
+      "ms": 1376.9282920000114,
+      "best": 0.9286338136719382,
+      "sim": 0.8495857415114428,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- 10. mitigated the impact of the Buyer Cause. 11. Record keeping and reportingThe Supplier must ensure that sui"
+    },
+    {
+      "id": "uk-courts",
+      "q": "Which courts have jurisdiction over disputes?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "clause"
+      ],
+      "ms": 1295.7695830000011,
+      "best": 0.8599629953038722,
+      "sim": 0.6870797499513768,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- If either Party does not wish to use, or continue to use mediation, or mediation does not resolve the dispute,"
+    },
+    {
+      "id": "uk-force-majeure",
+      "q": "What counts as a Force Majeure Event?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "definition",
+        "table"
+      ],
+      "ms": 1331.4740829999937,
+      "best": 0.8969204777513472,
+      "sim": 0.7993402600681755,
+      "rank": {
+        "vector": 3,
+        "keyword": 4,
+        "fused": 3,
+        "final": 3
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- 39. Circumstances beyond your controlAny Party affected by a Force Majeure Event is excused from performing it"
+    },
+    {
+      "id": "uk-cancel-order",
+      "q": "What does the buyer pay if it cancels an order with less than 14 days' notice?",
+      "doc": "uk-short-form-contract-v1.5A",
+      "tags": [
+        "clause"
+      ],
+      "ms": 2052.9479999999894,
+      "best": 0.9158311411156818,
+      "sim": 0.7794586126544417,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- - The Supplier must provide all tools, information and instructions the Buyer needs to make use of the Goods. "
+    },
+    {
+      "id": "rfc-429",
+      "q": "Which status code should a server return when a client sends too many requests?",
+      "doc": "rfc6585",
+      "tags": [
+        "plain-text"
+      ],
+      "ms": 2379.2414169999975,
+      "best": 0.9154921956745303,
+      "sim": 0.8269771750027716,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "rfc6585 p- The 428 status code indicates that the origin server requires the request to be conditional. Its typical use i"
+    },
+    {
+      "id": "rfc-retry-after",
+      "q": "Which header tells a client how long to wait before retrying?",
+      "doc": "rfc6585",
+      "tags": [
+        "plain-text"
+      ],
+      "ms": 1712.969624999998,
+      "best": 0.6353262407988343,
+      "sim": 0.7306914547292095,
+      "rank": {
+        "vector": 1,
+        "keyword": 2,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "rfc6585 p- The 429 status code indicates that the user has sent too many requests in a given amount of time (\"rate limiti"
+    },
+    {
+      "id": "rfc-428",
+      "q": "What does status code 428 mean?",
+      "doc": "rfc6585",
+      "tags": [
+        "plain-text"
+      ],
+      "ms": 968.8920829999988,
+      "best": 0.936067518766012,
+      "sim": 0.8003388165215967,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "rfc6585 p- The 428 status code indicates that the origin server requires the request to be conditional. Its typical use i"
+    },
+    {
+      "id": "rfc-431-cache",
+      "q": "Can a 431 response be cached?",
+      "doc": "rfc6585",
+      "tags": [
+        "plain-text",
+        "reasoning"
+      ],
+      "ms": 1670.090916999994,
+      "best": 0.7668615348784509,
+      "sim": 0.6997162341733258,
+      "rank": {
+        "vector": 1,
+        "keyword": 2,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "rfc6585 p- Nottingham & Fielding Standards Track [Page 3] RFC 6585 Additional HTTP Status Codes April 2012 5. 431 Request"
+    },
+    {
+      "id": "rfc-511",
+      "q": "When should a server respond with 511?",
+      "doc": "rfc6585",
+      "tags": [
+        "plain-text"
+      ],
+      "ms": 2339.471417000008,
+      "best": 0.8390969099530506,
+      "sim": 0.7592355586921052,
+      "rank": {
+        "vector": 2,
+        "keyword": 2,
+        "fused": 3,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "rfc6585 p- The 511 status code indicates that the client needs to authenticate to gain network access. The response repre"
+    },
+    {
+      "id": "k8s-max-unavailable",
+      "q": "What is the default value of maxUnavailable?",
+      "doc": "k8s-deployment",
+      "tags": [
+        "markdown"
+      ],
+      "ms": 1243.0701249999984,
+      "best": 0.9160511076248848,
+      "sim": 0.7107015596984008,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- ##### Max Surge `.spec.strategy.rollingUpdate.maxSurge` is an optional field that specifies the maximum number"
+    },
+    {
+      "id": "k8s-rollback",
+      "q": "How do I roll back a Deployment to the previous revision?",
+      "doc": "k8s-deployment",
+      "tags": [
+        "markdown",
+        "code"
+      ],
+      "ms": 2062.7514999999985,
+      "best": 0.9977680483339534,
+      "sim": 0.8446404615687514,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- ### Rolling Back to a Previous Revision Follow the steps given below to rollback the Deployment from the curre"
+    },
+    {
+      "id": "k8s-history",
+      "q": "How many old ReplicaSets are kept by default?",
+      "doc": "k8s-deployment",
+      "tags": [
+        "markdown"
+      ],
+      "ms": 969.3866669999989,
+      "best": 0.9724406649173609,
+      "sim": 0.7184319496154785,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- ### Revision History Limit A Deployment's revision history is stored in the ReplicaSets it controls. `.spec.re"
+    },
+    {
+      "id": "k8s-deadline",
+      "q": "What is the default progress deadline for a Deployment?",
+      "doc": "k8s-deployment",
+      "tags": [
+        "markdown"
+      ],
+      "ms": 2094.869292000003,
+      "best": 0.9543009393616898,
+      "sim": 0.7943974750049614,
+      "rank": {
+        "vector": 1,
+        "keyword": 8,
+        "fused": 2,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- ### Progress Deadline Seconds `.spec.progressDeadlineSeconds` is an optional field that specifies the number o"
+    },
+    {
+      "id": "k8s-strategies",
+      "q": "Which deployment strategies can I choose from?",
+      "doc": "k8s-deployment",
+      "tags": [
+        "markdown"
+      ],
+      "ms": 2037.403874999989,
+      "best": 0.5743144296686704,
+      "sim": 0.7305250374898838,
+      "rank": {
+        "vector": 4,
+        "keyword": null,
+        "fused": 18,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- ### Strategy `.spec.strategy` specifies the strategy used to replace old Pods by new ones. `.spec.strategy.typ"
+    },
+    {
+      "id": "k8s-pause",
+      "q": "How do I pause a rollout?",
+      "doc": "k8s-deployment",
+      "tags": [
+        "markdown",
+        "code"
+      ],
+      "ms": 1217.8450000000012,
+      "best": 0.9870303460874317,
+      "sim": 0.7594540858594141,
+      "rank": {
+        "vector": 1,
+        "keyword": 1,
+        "fused": 1,
+        "final": 1
+      },
+      "docRank": 1,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- ## Pausing and Resuming a rollout of a Deployment {#pausing-and-resuming-a-deployment} When you update a Deplo"
+    },
+    {
+      "id": "u-wage-base-2027",
+      "q": "What is the social security wage base for 2027?",
+      "doc": null,
+      "tags": [
+        "near-miss"
+      ],
+      "ms": 1952.8624579999887,
+      "best": 0.5638431361942464,
+      "sim": 0.7337496936693517,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p29 The and Medicare taxes from your employees’ wages and pay wage base limit is the maximum wage subject to the t"
+    },
+    {
+      "id": "u-roberta-dropout",
+      "q": "What dropout rate does RoBERTa use?",
+      "doc": null,
+      "tags": [
+        "near-miss"
+      ],
+      "ms": 1553.3279159999802,
+      "best": 0.08351474062241639,
+      "sim": 0.5233963672169764,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p13 In addition to the architecture differences, BERT and OpenAI GPT are fine-tuning approaches, while ELMo is a f"
+    },
+    {
+      "id": "u-http-418",
+      "q": "What does HTTP status code 418 mean?",
+      "doc": null,
+      "tags": [
+        "near-miss"
+      ],
+      "ms": 1671.2399580000201,
+      "best": 0.6283617688262294,
+      "sim": 0.7702953126762613,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "rfc6585 p- The 429 status code indicates that the user has sent too many requests in a given amount of time (\"rate limiti"
+    },
+    {
+      "id": "u-statefulset-pvc",
+      "q": "How do I add a volume claim template to a StatefulSet?",
+      "doc": null,
+      "tags": [
+        "near-miss"
+      ],
+      "ms": 1300.683417000022,
+      "best": 0.023947095789909115,
+      "sim": 0.6560990419328888,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "k8s-deployment p- Exercise great caution and ensure you grasp the following implications: * **Additions:** When you create a new"
+    },
+    {
+      "id": "u-uk-min-wage",
+      "q": "What is the UK national minimum wage?",
+      "doc": null,
+      "tags": [
+        "near-miss"
+      ],
+      "ms": 1510.4882080000243,
+      "best": 0.08809168528539843,
+      "sim": 0.6810179948806812,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- TaxThe Supplier must not breach any tax or social security obligations and must enter into a binding agreement"
+    },
+    {
+      "id": "u-gpt3",
+      "q": "How many parameters does GPT-3 have?",
+      "doc": null,
+      "tags": [
+        "off-topic"
+      ],
+      "ms": 1692.7194589999854,
+      "best": 0.18248397276411402,
+      "sim": 0.6031516790390186,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "bert-naacl-2019 p5 attention mechanism in the Transformer al- The General Language Understanding Evaluation lows BERT to model ma"
+    },
+    {
+      "id": "u-capital",
+      "q": "What is the capital of Australia?",
+      "doc": null,
+      "tags": [
+        "off-topic"
+      ],
+      "ms": 1681.846332999994,
+      "best": 0.07982140620721136,
+      "sim": 0.48098359832021176,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "uk-short-form-contract-v1.5A p- registered address; - the Certifications held by the Sub-contractor or third party; the Sites used by the Sub-"
+    },
+    {
+      "id": "u-fifa",
+      "q": "Who won the 2022 FIFA World Cup?",
+      "doc": null,
+      "tags": [
+        "off-topic"
+      ],
+      "ms": 1614.046291000006,
+      "best": 0.020525952318536607,
+      "sim": 0.5090740789031607,
+      "rank": {
+        "vector": null,
+        "keyword": null,
+        "fused": null,
+        "final": null
+      },
+      "docRank": null,
+      "pageOk": null,
+      "staleVersionPassages": 0,
+      "top1": "IRS Publication 15 p31 | they owe. | that you will report less than $2,500, deposit under the rules explained in this section so that"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+packages:
+  - api
+  - web
+  - shared
+allowBuilds:
+  esbuild: false # binary comes from the @esbuild/<platform> package
+  onnxruntime-node: false # CPU binaries are bundled; the script only fetches CUDA extras
+  protobufjs: false
+minimumReleaseAgeExclude:
+  - express-rate-limit@8.7.6
+  - openai@7.72.0
+  - "@testing-library/user-event@14.6.15"
+  - jsdom@31.1.0
+  - lru-cache@11.6.0
